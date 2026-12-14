@@ -7,4 +7,4 @@ scipy>=1.10
 scikit-image>=0.21
 scikit-learn>=1.2
 SimpleITK>=2.3
-# 精确版本与可复现环境见 env/：environment_haima.yml / environment_isicdm-hippo.yml / environment_umamba.yml
+# 精确版本与可复现环境见 env/：environment_haima.yml / environment_isicdm-hippo.yml
