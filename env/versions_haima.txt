@@ -1,0 +1,9 @@
+python 3.12.15
+torch 2.11.0+cu128 cuda_available True torch_cuda 12.8
+monai 1.6.2 nibabel 5.4.2 numpy 2.5.2 scipy 1.18.1 skimage 0.26.0
+SimpleITK True
+
+nnunetv2
+Name: nnunetv2
+Version: 2.8.1
+Location: D:\Anaconda\envs\Haima\Lib\site-packages

@@ -1,0 +1,15 @@
+{
+  "channel_names": {
+    "0": "T1w"
+  },
+  "labels": {
+    "background": 0,
+    "hippocampus": 1
+  },
+  "numTraining": 438,
+  "file_ending": ".nii.gz",
+  "name": "HippocampusBinary",
+  "description": "Binary hippocampus (labels 1+2 merged)",
+  "reference": "derived from Dataset501",
+  "licence": "Challenge data"
+}

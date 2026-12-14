@@ -1,0 +1,16 @@
+{
+  "channel_names": {
+    "0": "T1w"
+  },
+  "labels": {
+    "background": 0,
+    "left_hippocampus": 1,
+    "right_hippocampus": 2
+  },
+  "numTraining": 438,
+  "file_ending": ".nii.gz",
+  "name": "HippocampusMultiCenter",
+  "description": "ISICDM 2026 multi-center T1-weighted hippocampus segmentation",
+  "reference": "ISICDM 2026 Challenge 1",
+  "licence": "Challenge data; do not redistribute"
+}
