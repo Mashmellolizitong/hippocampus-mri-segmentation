@@ -4,13 +4,9 @@
 
 ```text
 weights/
-├── binary500/fold_0..4/checkpoint_best.pth
-├── binary1000/fold_0..4/checkpoint_final.pth
-├── site1_501/fold_0..4/checkpoint_best.pth
-├── site1_502/fold_0..4/checkpoint_best.pth
-├── site1_segresnetds/fold_0..4/best_model.pt
-└── site1_umamba/fold_0..4/checkpoint_best.pth
+├── binary1000/fold_0..4/checkpoint_final.pth   # 5，主模型（1000ep）
+└── binary500/fold_0..4/checkpoint_best.pth     # 5，1000ep 续训的初始化权重
 ```
 
-- 二值管线只需要 `binary500` / `binary1000`。
-- 四模型融合需要全部六组 + U-Mamba 环境。
+- 推理使用 `binary1000` 五折权重（`checkpoint_final.pth`）。
+- `binary500` 为 binary1000 的 500ep 预热权重（也可用于 500ep 对照推理）。

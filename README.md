@@ -61,7 +61,7 @@ ISICDM 2026 海马体分割挑战赛方案与可复现代码。
 │   │   ├── setup_nnunet.sh     # 生成 Dataset504 workspace
 │   │   └── README.md
 │   ├── eval/              # eval_hd95.py / eval_fold4_1000.py / eval_vanilla501_oof.py
-│   ├── trainers/          # nnUNetTrainerBoundaryWeightedBinary1000.py / Binary500.py
+│   ├── trainers/          # Binary1000 / Binary500 训练器 + 共享边界加权损失实现（BoundaryWeighted1000.py）
 │   └── common/validate_submission_zip.py
 ├── training/
 │   ├── dataset_json/      # Dataset501（来源）、Dataset504（二值）
